@@ -1,0 +1,17 @@
+# Pasta de dependências
+node_modules/
+
+# Arquivos de log
+*.log
+
+# Arquivos de ambiente (senhas, configs)
+.env
+
+# Relatórios (ex: k6)
+reports/
+
+# Arquivos temporários
+*.tmp
+
+# Arquivos do sistema
+.DS_Store
